@@ -34,6 +34,8 @@ RUN git clone https://github.com/QwenLM/Qwen3-TTS.git /workspace/qwen3-tts-src &
 
 # 4. Остальные зависимости из requirements.txt
 COPY requirements.txt /workspace/requirements.txt
+
+RUN pip install --no-cache-dir --ignore-installed "cryptography>=50.0.2"
 RUN pip install --no-cache-dir -r /workspace/requirements.txt
 
 # 5. Дополнительные зависимости (были в bootstrap)
