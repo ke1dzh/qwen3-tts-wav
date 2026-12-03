@@ -416,7 +416,7 @@ def handler_stream(job_input: dict, output_format: str):
 
 
 if __name__ == "__main__":
-    runpod.serverless.start({
-        "handler": handler,
-        "return_aggregate_stream": True  # True required for /runsync to capture generator yields
-    })
+    runpod.serverless.start(
+        handler=handler,
+        return_aggregate_stream=True
+    )
