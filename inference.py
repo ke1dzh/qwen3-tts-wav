@@ -47,7 +47,7 @@ log = logging.getLogger(__name__)
 
 
 # Add qwen_tts to path from the reference project
-sys.path.insert(0, '/opt/docker/Qwen3-TTS')
+sys.path.insert(0, '/workspace/qwen3-tts-src')
 
 
 def load_audio(
